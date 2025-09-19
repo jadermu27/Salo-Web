@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #ecb3ef;
+    line-height: 1.6;
+    padding: 15px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #ff99ff;
+    color: #1a1a1a;
+    padding: 15px 0;
+    text-align: center;
+    border-bottom: 5px solid #ff66ff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 2rem;
+    text-shadow: 2px 2px #ff66ff;
+    font-weight: bold;
+    color: #1a1a1a;
+    text-align: center;
+    padding: 0 10px;
+}
+
+.paginas-section {
+    background: #ffffff;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    width: 100%;
+    flex-grow: 1;
+}
+
+.paginas-section h2 {
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    text-align: center;
+    text-shadow: 1px 1px #ff99ff;
+}
+
+.paginas-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.pagina-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.pagina {
+    background: #f7f7f7;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 150px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid #ff99ff;
+}
+
+.pagina:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.pagina h3 {
+    color: #1a1a1a;
+    margin: 10px 0 5px;
+    font-size: 1.1rem;
+    text-shadow: 1px 1px #ff99ff;
+}
+
+.pagina-icon {
+    margin: 0 auto;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 50%;
+    padding: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.pagina-icon img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+footer {
+    background: #ff99ff;
+    color: #1a1a1a;
+    text-align: center;
+    padding: 15px 0;
+    border-top: 5px solid #ff66ff;
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    border-radius: 10px;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 1rem;
+    text-shadow: 1px 1px #ff66ff;
+}
+
+/* Media Queries para Responsividad */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.7rem;
+    }
+    
+    .paginas-section {
+        padding: 15px;
+        margin: 15px auto;
+    }
+    
+    .paginas-section h2 {
+        font-size: 1.3rem;
+    }
+    
+    .paginas-container {
+        gap: 15px;
+    }
+    
+    .pagina {
+        width: 130px;
+        padding: 12px;
+    }
+    
+    .pagina-icon {
+        width: 70px;
+        height: 70px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    .paginas-section {
+        padding: 12px;
+        margin: 10px auto;
+    }
+    
+    .paginas-section h2 {
+        font-size: 1.2rem;
+        margin-bottom: 15px;
+    }
+    
+    .paginas-container {
+        gap: 12px;
+    }
+    
+    .pagina {
+        width: 110px;
+        padding: 10px;
+    }
+    
+    .pagina h3 {
+        font-size: 1rem;
+    }
+    
+    .pagina-icon {
+        width: 60px;
+        height: 60px;
+    }
+    
+    footer p {
+        font-size: 0.9rem;
+    }
+}
